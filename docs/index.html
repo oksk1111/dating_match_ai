@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrueMatch AI - Figma Design Generator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #2C3E50;
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: white;
+        }
+        
+        .header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card h3 {
+            color: #FF6B6B;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .card p {
+            color: #6C757D;
+            margin-bottom: 1.5rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #FF6B6B;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background: #E85555;
+            transform: scale(1.05);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid #FF6B6B;
+            color: #FF6B6B;
+        }
+        
+        .btn-secondary:hover {
+            background: #FF6B6B;
+            color: white;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        
+        .feature {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            color: white;
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .api-demo {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+        
+        .code-block {
+            background: #2C3E50;
+            color: #ECF0F1;
+            padding: 1.5rem;
+            border-radius: 10px;
+            font-family: 'Monaco', 'Consolas', monospace;
+            overflow-x: auto;
+            margin: 1rem 0;
+        }
+        
+        .screens-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .screen-card {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+        }
+        
+        .screen-number {
+            display: inline-block;
+            background: #FF6B6B;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            line-height: 30px;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        
+        .status {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: #06D6A0;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎨 TrueMatch AI</h1>
+            <p>AI 기반 데이팅 앱 Figma 디자인 자동 생성 시스템</p>
+            <div style="margin-top: 1rem;">
+                <span class="status">✅ 시스템 실행 중</span>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🤖</div>
+                <h3>AI 기반 설계</h3>
+                <p>기획서를 분석하여 자동으로 UI/UX 구조 생성</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎯</div>
+                <h3>완전 자동화</h3>
+                <p>9개 주요 화면 자동 생성 및 디자인 시스템 구축</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🔗</div>
+                <h3>Figma 연동</h3>
+                <p>API를 통한 직접적인 Figma 파일 생성</p>
+            </div>
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <h3>📱 생성된 화면 구조</h3>
+                <p>TrueMatch AI 데이팅 앱의 완전한 화면 구조를 확인하세요.</p>
+                <button class="btn" onclick="fetchData('/design-summary')">화면 구조 보기</button>
+            </div>
+            
+            <div class="card">
+                <h3>🎨 완전한 디자인 가이드</h3>
+                <p>색상, 타이포그래피, 컴포넌트 등 전체 디자인 시스템을 확인하세요.</p>
+                <button class="btn" onclick="fetchData('/complete-design-guide')">디자인 가이드 보기</button>
+            </div>
+            
+            <div class="card">
+                <h3>🛠️ 디자인 시스템</h3>
+                <p>재사용 가능한 UI 컴포넌트와 스타일 가이드를 확인하세요.</p>
+                <button class="btn" onclick="fetchData('/design-system')">디자인 시스템 보기</button>
+            </div>
+            
+            <div class="card">
+                <h3>📋 Figma 구현 가이드</h3>
+                <p>단계별 Figma 구현 방법과 프로토타이핑 가이드를 확인하세요.</p>
+                <button class="btn" onclick="fetchData('/figma-instructions')">구현 가이드 보기</button>
+            </div>
+        </div>
+
+        <div class="api-demo">
+            <h3>📊 생성된 화면 목록</h3>
+            <div class="screens-grid">
+                <div class="screen-card">
+                    <div class="screen-number">1</div>
+                    <h4>온보딩</h4>
+                    <p>앱 소개 및 시작</p>
+                </div>
+                <div class="screen-card">
+                    <div class="screen-number">2</div>
+                    <h4>회원가입</h4>
+                    <p>기본 정보 입력</p>
+                </div>
+                <div class="screen-card">
+                    <div class="screen-number">3</div>
+                    <h4>신원인증</h4>
+                    <p>다층적 신원 확인</p>
+                </div>
+                <div class="screen-card">
+                    <div class="screen-number">4</div>
+                    <h4>AI 성향분석</h4>
+                    <p>개인 성향 테스트</p>
+                </div>
+                <div class="screen-card">
+                    <div class="screen-number">5</div>
+                    <h4>프로필 설정</h4>
+                    <p>상세 프로필 완성</p>
+                </div>
+                <div class="screen-card">
+                    <div class="screen-number">6</div>
+                    <h4>메인 매칭</h4>
+                    <p>스와이프 기반 매칭</p>
+                </div>
+                <div class="screen-card">
+                    <div class="screen-number">7</div>
+                    <h4>채팅 목록</h4>
+                    <p>매치된 상대방 목록</p>
+                </div>
+                <div class="screen-card">
+                    <div class="screen-number">8</div>
+                    <h4>채팅 상세</h4>
+                    <p>실시간 대화</p>
+                </div>
+                <div class="screen-card">
+                    <div class="screen-number">9</div>
+                    <h4>AI 성향 결과</h4>
+                    <p>분석 결과 및 궁합도</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="api-demo">
+            <h3>🎨 디자인 시스템</h3>
+            <div class="code-block">
+Primary Colors:
+- Main: #FF6B6B (메인 핑크)
+- Light: #FF8E8E 
+- Dark: #E85555
+
+Secondary Colors:
+- Main: #4ECDC4 (민트)
+- Light: #7FDBD5
+- Dark: #3ABAB1
+
+Typography:
+- H1: 32px, Bold
+- H2: 24px, Semibold
+- Body: 16px, Regular
+            </div>
+        </div>
+
+        <div id="result" style="display: none;" class="api-demo">
+            <h3>API 응답 결과</h3>
+            <pre id="result-content" class="code-block"></pre>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem; color: white;">
+            <p>🚀 <strong>TrueMatch AI 디자인 시스템</strong> - Figma와 MCP를 활용한 자동 UI/UX 생성</p>
+            <p style="margin-top: 0.5rem; opacity: 0.8;">기획서 기반 완전 자동화된 데이팅 앱 디자인</p>
+        </div>
+    </div>
+
+    <script>
+        // 로컬 서버 URL (실제 배포 시 변경 필요)
+        const API_BASE_URL = 'http://127.0.0.1:5000';
+        
+        async function fetchData(endpoint) {
+            try {
+                document.getElementById('result').style.display = 'none';
+                
+                const response = await fetch(API_BASE_URL + endpoint);
+                const data = await response.json();
+                
+                document.getElementById('result-content').textContent = JSON.stringify(data, null, 2);
+                document.getElementById('result').style.display = 'block';
+                document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
+            } catch (error) {
+                document.getElementById('result-content').textContent = `Error: ${error.message}\n\nMCP 서버가 실행 중인지 확인해주세요.\n서버 URL: ${API_BASE_URL}`;
+                document.getElementById('result').style.display = 'block';
+                document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+        
+        // 페이지 로드 시 서버 상태 확인
+        window.addEventListener('load', async () => {
+            try {
+                const response = await fetch(API_BASE_URL);
+                if (response.ok) {
+                    console.log('✅ MCP 서버 연결 성공');
+                } else {
+                    console.log('⚠️ MCP 서버 응답 오류');
+                }
+            } catch (error) {
+                console.log('❌ MCP 서버 연결 실패:', error.message);
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,245 @@
+{
+  "screens": [
+    {
+      "id": "onboarding",
+      "name": "01. 온보딩",
+      "dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "elements": [
+        {
+          "type": "text",
+          "content": "TrueMatch AI",
+          "style": {
+            "fontSize": 32,
+            "color": "#FF6B6B",
+            "fontWeight": "bold"
+          },
+          "position": {
+            "x": 187,
+            "y": 200
+          }
+        },
+        {
+          "type": "button",
+          "content": "시작하기",
+          "style": {
+            "backgroundColor": "#FF6B6B",
+            "color": "white",
+            "borderRadius": 25
+          },
+          "size": {
+            "width": 300,
+            "height": 50
+          },
+          "position": {
+            "x": 37,
+            "y": 650
+          }
+        }
+      ]
+    },
+    {
+      "id": "signup",
+      "name": "02. 회원가입",
+      "dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "elements": [
+        {
+          "type": "circle",
+          "style": {
+            "backgroundColor": "#4ECDC4",
+            "border": "2px solid #ddd"
+          },
+          "size": {
+            "width": 120,
+            "height": 120
+          },
+          "position": {
+            "x": 127,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "identity_verification",
+      "name": "03. 신원인증",
+      "dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "elements": []
+    },
+    {
+      "id": "personality_test",
+      "name": "04. AI 성향분석",
+      "dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "elements": []
+    },
+    {
+      "id": "profile_setup",
+      "name": "05. 프로필 설정",
+      "dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "elements": []
+    },
+    {
+      "id": "main_swipe",
+      "name": "06. 메인 (매칭)",
+      "dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "elements": [
+        {
+          "type": "card",
+          "style": {
+            "backgroundColor": "white",
+            "borderRadius": 20,
+            "shadow": "0 8px 32px rgba(0,0,0,0.1)"
+          },
+          "size": {
+            "width": 320,
+            "height": 500
+          },
+          "position": {
+            "x": 27,
+            "y": 150
+          }
+        },
+        {
+          "type": "circle",
+          "style": {
+            "backgroundColor": "#4ECDC4",
+            "border": "2px solid #ddd"
+          },
+          "size": {
+            "width": 120,
+            "height": 120
+          },
+          "position": {
+            "x": 127,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "chat_list",
+      "name": "07. 채팅 목록",
+      "dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "elements": [
+        {
+          "type": "list_item",
+          "content": "매치 1",
+          "style": {
+            "backgroundColor": "white",
+            "borderBottom": "1px solid #f0f0f0"
+          },
+          "size": {
+            "width": 343,
+            "height": 70
+          },
+          "position": {
+            "x": 16,
+            "y": 180
+          }
+        },
+        {
+          "type": "list_item",
+          "content": "매치 2",
+          "style": {
+            "backgroundColor": "white",
+            "borderBottom": "1px solid #f0f0f0"
+          },
+          "size": {
+            "width": 343,
+            "height": 70
+          },
+          "position": {
+            "x": 16,
+            "y": 250
+          }
+        },
+        {
+          "type": "list_item",
+          "content": "매치 3",
+          "style": {
+            "backgroundColor": "white",
+            "borderBottom": "1px solid #f0f0f0"
+          },
+          "size": {
+            "width": 343,
+            "height": 70
+          },
+          "position": {
+            "x": 16,
+            "y": 320
+          }
+        },
+        {
+          "type": "list_item",
+          "content": "매치 4",
+          "style": {
+            "backgroundColor": "white",
+            "borderBottom": "1px solid #f0f0f0"
+          },
+          "size": {
+            "width": 343,
+            "height": 70
+          },
+          "position": {
+            "x": 16,
+            "y": 390
+          }
+        },
+        {
+          "type": "list_item",
+          "content": "매치 5",
+          "style": {
+            "backgroundColor": "white",
+            "borderBottom": "1px solid #f0f0f0"
+          },
+          "size": {
+            "width": 343,
+            "height": 70
+          },
+          "position": {
+            "x": 16,
+            "y": 460
+          }
+        }
+      ]
+    },
+    {
+      "id": "chat_detail",
+      "name": "08. 채팅 상세",
+      "dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "elements": []
+    },
+    {
+      "id": "ai_analysis",
+      "name": "09. AI 성향 결과",
+      "dimensions": {
+        "width": 375,
+        "height": 812
+      },
+      "elements": []
+    }
+  ]
+}
