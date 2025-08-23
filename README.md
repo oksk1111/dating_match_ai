@@ -25,13 +25,13 @@ AI 기반 개인화 성향 분석과 글로벌 신원 인증을 특징으로 하
 - 실시간 부적절한 콘텐츠 모니터링
 - 프라이버시 보호 위치 서비스
 
-## 📱 앱 구조
+## 📱 멀티플랫폼 앱 구조
 
-### 모바일 앱 (React Native)
+### 🌐 웹 앱 (React)
+**외부 접속 URL**: https://oksk1111.github.io/dating_match_ai/webapp/
 ```
-mobile/
+webapp/
 ├── src/
-│   ├── components/     # 재사용 가능한 UI 컴포넌트
 │   ├── screens/        # 앱 화면들
 │   │   ├── OnboardingScreen.tsx    # 온보딩
 │   │   ├── LoginScreen.tsx         # 로그인
@@ -42,6 +42,18 @@ mobile/
 │   │   ├── MatchesScreen.tsx       # 매치 목록
 │   │   ├── MessagesScreen.tsx      # 메시지
 │   │   └── ProfileScreen.tsx       # 프로필
+│   ├── App.tsx         # 메인 앱 컴포넌트
+│   └── index.tsx       # 앱 진입점
+├── public/
+└── package.json
+```
+
+### 📱 모바일 앱 (React Native)
+```
+mobile/
+├── src/
+│   ├── components/     # 재사용 가능한 UI 컴포넌트
+│   ├── screens/        # 앱 화면들 (웹앱과 동일한 구조)
 │   ├── navigation/     # 앱 네비게이션
 │   ├── types/          # TypeScript 타입 정의
 │   ├── utils/          # 유틸리티 함수
@@ -49,7 +61,8 @@ mobile/
 └── package.json
 ```
 
-### 웹 버전
+### 🖥️ 정적 웹사이트
+**외부 접속 URL**: https://oksk1111.github.io/dating_match_ai/
 ```
 web/
 ├── index.html          # 기본 랜딩 페이지
@@ -58,7 +71,14 @@ web/
 
 ## 🛠️ 기술 스택
 
-### 모바일 앱
+### 웹 앱 (React)
+- **React 18**: 현대적인 웹 앱 개발
+- **TypeScript**: 타입 안전성
+- **React Router 6**: SPA 라우팅
+- **CSS3**: 반응형 디자인
+- **GitHub Pages**: 무료 호스팅
+
+### 모바일 앱 (React Native)
 - **React Native 0.72.4**: 크로스플랫폼 모바일 개발
 - **TypeScript**: 타입 안전성
 - **React Navigation 6**: 네비게이션
@@ -67,7 +87,7 @@ web/
 - **React Native Reanimated**: 애니메이션
 - **React Native Gesture Handler**: 제스처 처리
 
-### 웹
+### 정적 웹사이트
 - **HTML5/CSS3/JavaScript**: 현대적인 웹 표준
 - **Responsive Design**: 모바일 최적화
 
@@ -84,7 +104,23 @@ git clone <repository-url>
 cd dating_match
 ```
 
-### 2. 모바일 앱 실행
+### 2. 웹 앱 실행 (React)
+```bash
+cd webapp
+
+# 의존성 설치
+npm install
+
+# 개발 서버 시작
+npm start
+
+# 빌드 (배포용)
+npm run build
+```
+
+**외부 접속**: https://oksk1111.github.io/dating_match_ai/webapp/
+
+### 3. 모바일 앱 실행 (React Native)
 ```bash
 cd mobile
 
@@ -101,7 +137,7 @@ npm run android
 npm start
 ```
 
-### 3. 웹 버전 실행
+### 4. 정적 웹사이트 실행
 ```bash
 cd web
 
@@ -112,7 +148,9 @@ python -m http.server 8000
 npx http-server
 ```
 
-### 4. MCP 서버 실행
+**외부 접속**: https://oksk1111.github.io/dating_match_ai/
+
+### 5. MCP 서버 실행
 ```bash
 # Python 가상환경 생성 및 활성화
 python -m venv .venv
