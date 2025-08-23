@@ -5,14 +5,14 @@ import { StatusBar } from 'react-native';
 import AppNavigator from './navigation/AppNavigator';
 
 const App: React.FC = () => {
-  return (
-    <SafeAreaProvider>
-      <NavigationContainer>
-        <StatusBar barStyle="dark-content" backgroundColor="#ffffff" />
-        <AppNavigator />
-      </NavigationContainer>
-    </SafeAreaProvider>
-  );
+    return (
+        <SafeAreaProvider>
+            <NavigationContainer>
+                <StatusBar barStyle="dark-content" backgroundColor="#ffffff" />
+                <AppNavigator />
+            </NavigationContainer>
+        </SafeAreaProvider>
+    );
 };
 
 export default App;

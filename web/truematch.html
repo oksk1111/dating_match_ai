@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,7 +24,7 @@
             margin: 0 auto;
             min-height: 100vh;
             background: #fff;
-            box-shadow: 0 0 30px rgba(0,0,0,0.2);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
             position: relative;
         }
 
@@ -47,8 +48,13 @@
         }
 
         @keyframes float {
-            0% { transform: translateX(-50px); }
-            100% { transform: translateX(50px); }
+            0% {
+                transform: translateX(-50px);
+            }
+
+            100% {
+                transform: translateX(50px);
+            }
         }
 
         .logo {
@@ -66,7 +72,7 @@
         }
 
         .header p {
-            color: rgba(255,255,255,0.9);
+            color: rgba(255, 255, 255, 0.9);
             font-size: 1.1rem;
             position: relative;
             z-index: 1;
@@ -81,8 +87,8 @@
             border-radius: 20px;
             padding: 30px;
             margin-bottom: 25px;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
-            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
             position: relative;
             overflow: hidden;
@@ -100,7 +106,7 @@
 
         .feature-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
         }
 
         .feature-icon {
@@ -140,14 +146,23 @@
             right: -50%;
             width: 100px;
             height: 100px;
-            background: rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.1);
             border-radius: 50%;
             animation: pulse 3s ease-in-out infinite;
         }
 
         @keyframes pulse {
-            0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.3; }
-            50% { transform: scale(1.2) rotate(180deg); opacity: 0.1; }
+
+            0%,
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 0.3;
+            }
+
+            50% {
+                transform: scale(1.2) rotate(180deg);
+                opacity: 0.1;
+            }
         }
 
         .cta-section h2 {
@@ -160,7 +175,7 @@
         }
 
         .cta-section p {
-            color: rgba(255,255,255,0.9);
+            color: rgba(255, 255, 255, 0.9);
             margin-bottom: 30px;
             font-size: 1.1rem;
             position: relative;
@@ -177,7 +192,7 @@
             font-weight: 600;
             cursor: pointer;
             transition: all 0.3s ease;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
             position: relative;
             z-index: 1;
             text-decoration: none;
@@ -187,7 +202,7 @@
         .cta-button:hover {
             background: #f8f9fa;
             transform: translateY(-2px);
-            box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
         }
 
         .stats {
@@ -200,7 +215,7 @@
         .stat-item {
             text-align: center;
             padding: 20px 10px;
-            background: rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.1);
             border-radius: 15px;
             backdrop-filter: blur(10px);
         }
@@ -215,7 +230,7 @@
 
         .stat-label {
             font-size: 0.9rem;
-            color: rgba(255,255,255,0.8);
+            color: rgba(255, 255, 255, 0.8);
         }
 
         .mockup-section {
@@ -239,7 +254,7 @@
             border-radius: 30px;
             margin: 20px auto;
             padding: 20px;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
             position: relative;
             overflow: hidden;
         }
@@ -265,7 +280,7 @@
             border-radius: 15px;
             position: relative;
             overflow: hidden;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
             margin-bottom: 20px;
         }
 
@@ -291,7 +306,7 @@
             border-radius: 50%;
             border: none;
             cursor: pointer;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
             font-size: 20px;
             transition: transform 0.2s ease;
         }
@@ -324,20 +339,20 @@
                 max-width: 100%;
                 box-shadow: none;
             }
-            
+
             .header {
                 padding: 40px 20px 30px;
             }
-            
+
             .main-content {
                 padding: 30px 20px;
             }
-            
+
             .stats {
                 grid-template-columns: 1fr;
                 gap: 15px;
             }
-            
+
             .phone-mockup {
                 width: 200px;
                 height: 360px;
@@ -357,18 +372,24 @@
         }
 
         @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
         }
     </style>
 </head>
+
 <body>
     <div class="container">
         <header class="header">
             <div class="logo">💝</div>
             <h1>TrueMatch AI</h1>
             <p>AI 기반 개인화 성향 분석과 신원 인증으로 진짜 연결을 만나보세요</p>
-            
+
             <div class="stats">
                 <div class="stat-item">
                     <span class="stat-number">92%</span>
@@ -448,7 +469,7 @@
             cards.forEach((card, index) => {
                 const cardTop = card.getBoundingClientRect().top;
                 const cardVisible = 150;
-                
+
                 if (cardTop < window.innerHeight - cardVisible) {
                     card.style.opacity = '1';
                     card.style.transform = 'translateY(0)';
@@ -464,7 +485,7 @@
                 card.style.transform = 'translateY(30px)';
                 card.style.transition = 'all 0.6s ease-out';
             });
-            
+
             setTimeout(animateOnScroll, 100);
         });
 
@@ -472,7 +493,7 @@
 
         // Add interactive elements
         document.querySelectorAll('.action-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
+            btn.addEventListener('click', function () {
                 if (this.classList.contains('like-btn')) {
                     this.innerHTML = '💖';
                     setTimeout(() => this.innerHTML = '♥', 500);
@@ -495,9 +516,9 @@
             heart.style.animation = 'floatUp 4s linear forwards';
             heart.style.pointerEvents = 'none';
             heart.style.zIndex = '1000';
-            
+
             document.body.appendChild(heart);
-            
+
             setTimeout(() => {
                 heart.remove();
             }, 4000);
@@ -519,4 +540,5 @@
         setInterval(createFloatingHeart, 3000);
     </script>
 </body>
+
 </html>
