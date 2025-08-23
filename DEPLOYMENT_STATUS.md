@@ -1,9 +1,10 @@
 # 🚀 GitHub Pages 배포 완료
 
 ## 배포 상태
+- ✅ 저장소 공개 모드로 변경 완료
 - ✅ GitHub Actions workflow 생성 완료
-- ✅ 코드 푸시 완료 (커밋: b82e363)
-- ✅ 자동 배포 시작됨
+- ✅ 코드 푸시 완료 (커밋: d9d5ef0)
+- ✅ 자동 배포 재시작됨
 
 ## 접속 URL
 **메인 사이트**: https://oksk1111.github.io/dating_match_ai/
